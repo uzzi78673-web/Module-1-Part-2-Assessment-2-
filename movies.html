@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -7,32 +8,48 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header class="site-header"><h1>Now Showing</h1></header>
-  <nav class="main-nav">
-    <a href="index.html">Home</a><a href="about.html">About</a>
-    <a href="map.html">Map</a><a href="shops.html">Shops</a>
-    <a href="movies.html">Movies</a><a href="contact.html">Contact</a>
+  <header class="site-header">
+    <h1>Now Showing</h1>
+    <p>Pine City Mall Cinema</p>
+  </header>
+
+  <nav class="main-nav" aria-label="Main navigation">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="map.html">Map</a>
+    <a href="shops.html">Shops</a>
+    <a href="movies.html">Movies</a>
+    <a href="contact.html">Contact</a>
   </nav>
+
   <main>
+    <h2>Choose a movie for more information</h2>
+
     <section class="movie-grid">
       <a class="movie-card" href="movie-pages/wild-journey.html">
         <img src="images/wild-journey-poster.jpg" alt="Wild Journey movie poster">
         <div class="movie-info">
           <h3>Wild Journey</h3>
-          <p>Starring: Amara James, Leo King</p>
-          <p>Age restriction: PG</p>
+          <p><strong>Actors:</strong> Amara James, Leo King</p>
+          <p><strong>Age restriction:</strong> PG</p>
+          <span class="button">View movie details</span>
         </div>
       </a>
+
       <a class="movie-card" href="movie-pages/starbound.html">
         <img src="images/starbound-poster.jpg" alt="Starbound movie poster">
         <div class="movie-info">
           <h3>Starbound</h3>
-          <p>Starring: Nia Cole, David Hart</p>
-          <p>Age restriction: 10–12 PG</p>
+          <p><strong>Actors:</strong> Nia Cole, David Hart</p>
+          <p><strong>Age restriction:</strong> 10–12 PG</p>
+          <span class="button">View movie details</span>
         </div>
       </a>
     </section>
   </main>
-  <footer class="site-footer"><p>&copy; 2026 Pine City Mall</p></footer>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Pine City Mall</p>
+  </footer>
 </body>
 </html>
