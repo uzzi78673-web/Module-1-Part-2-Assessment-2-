@@ -1,0 +1,43 @@
+pine-city-mall/
+├── index.html
+├── about.html
+├── map.html
+├── shops.html
+├── movies.html
+├── contact.html
+├── style.css
+├── shop-pages/
+│   ├── pine-fashion.html
+│   ├── fresh-mart.html
+│   ├── tech-hub.html
+│   ├── book-nook.html
+│   ├── spice-garden.html
+│   └── cineplex.html
+├── movie-pages/
+│   ├── wild-journey.html
+│   └── starbound.html
+└── images/
+    ├── mall.jpg
+    ├── mall-interior.jpg
+    ├── mall-courtyard.jpg
+    ├── mall-map.jpg
+    ├── pine-fashion-logo.png
+    ├── fresh-mart-logo.png
+    ├── tech-hub-logo.png
+    ├── book-nook-logo.png
+    ├── spice-garden-logo.png
+    ├── cineplex-logo.png
+    ├── fashion-1.jpg
+    ├── fashion-2.jpg
+    ├── supermarket-1.jpg
+    ├── supermarket-2.jpg
+    ├── electronics-1.jpg
+    ├── electronics-2.jpg
+    ├── books-1.jpg
+    ├── books-2.jpg
+    ├── restaurant-1.jpg
+    ├── restaurant-2.jpg
+    ├── cinema-1.jpg
+    ├── cinema-2.jpg
+    ├── wild-journey-poster.jpg
+    └── starbound-poster.jpg
